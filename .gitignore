@@ -1,0 +1,5 @@
+# Git ignore patterns
+*.log
+*.tmp
+bin/
+obj/
